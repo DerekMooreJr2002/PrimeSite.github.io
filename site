@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PrimeSite | Real Estate Solutions</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #0a0f1c; color: white; }
+    header { display: flex; justify-content: space-between; padding: 20px; background: #05080f; }
+    nav a { margin: 0 15px; color: #00aaff; text-decoration: none; }
+    .hero { text-align: center; padding: 100px 20px; }
+    .hero h1 { font-size: 3em; }
+    .cta { background: #00aaff; padding: 15px 30px; border: none; color: black; cursor: pointer; }
+    section { padding: 60px 20px; }
+    .services { display: flex; flex-wrap: wrap; gap: 20px; }
+    .card { flex: 1; min-width: 250px; background: #111827; padding: 20px; border-radius: 10px; }
+    form { display: flex; flex-direction: column; max-width: 400px; margin: auto; }
+    input, textarea { margin: 10px 0; padding: 10px; }
+    footer { text-align: center; padding: 20px; background: #05080f; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h2>PrimeSite</h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <h1>Sell Your Property Fast</h1>
+  <p>We connect motivated sellers with serious buyers.</p>
+  <button class="cta" onclick="document.getElementById('contact').scrollIntoView()">Get Offer</button>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Cash Offers</h3>
+      <p>Get competitive cash offers within 24 hours.</p>
+    </div>
+    <div class="card">
+      <h3>Fast Closings</h3>
+      <p>Close deals in as little as 7 days.</p>
+    </div>
+    <div class="card">
+      <h3>No Repairs Needed</h3>
+      <p>Sell your property as-is, no hassle.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Get Your Cash Offer</h2>
+  <form action="https://formspree.io/f/yourformid" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <input type="text" name="property" placeholder="Property Address" required>
+    <textarea name="message" placeholder="Details"></textarea>
+    <button class="cta" type="submit">Submit</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 PrimeSite. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
